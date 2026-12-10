@@ -1,6 +1,6 @@
 # Family Ledger – Privacy Policy
 
-_Effective date: 9 December 2026_
+_Effective date: 10 December 2026_
 
 Family Ledger ("the app") is a personal expense tracker for Android. This
 policy explains what data the app handles and how. In short: **your data stays
@@ -44,12 +44,13 @@ including the Limited Use requirements. Data obtained through Google APIs is
 used only to provide the backup and restore feature, is not used for
 advertising, is not sold, and is not transferred to anyone.
 
-## 3. Android Auto Backup
+## 3. Android device backup
 
-If Android's own backup is enabled on your phone, Android may include the
-app's database in your device backup to your Google account, as it does for
-other apps. This is managed by Android and Google under your phone's backup
-settings.
+The app opts out of Android's own cloud backup, so your expenses are not
+included in your phone's backup to Google. The only cloud backup is the
+optional Google Drive backup described above. When you set up a new phone by
+copying directly from your old one (cable or wireless transfer), Android may
+copy the app's data to the new phone.
 
 ## 4. App lock (face, fingerprint, PIN)
 
@@ -61,12 +62,13 @@ your face data, fingerprints or PIN.
 
 If you add the widget, it shows today's and this month's totals on your home
 screen. These figures are stored on your device for the widget only. You can
-hide them (Settings → Hide amounts on home-screen widget).
+hide them, in the widget and on the app's Home screen (Settings → Hide
+amounts on Home & widget).
 
-## 6. Excel import and export
+## 6. Excel export
 
-Files you import are read on your device. Files you export are created on your
-device and are shared or saved only where you choose.
+Files you export are created on your device and are shared or saved only where
+you choose. The app does not import files.
 
 ## 7. What the app does not do
 
@@ -78,7 +80,9 @@ device and are shared or saved only where you choose.
 ## 8. Your choices and deleting your data
 
 - **Delete all data** (Settings → Danger zone) permanently removes all
-  expenses from the phone and, optionally, all Google Drive backups.
+  expenses, categories, budgets and settings from the phone, disconnects your
+  Google account and, optionally, deletes all Google Drive backups. The app
+  then starts over as if newly installed.
 - Uninstalling the app removes its data from the phone.
 - Removing the app's access in your Google account stops all backups.
 
@@ -94,4 +98,4 @@ a new effective date.
 
 ## 11. Contact
 
-Questions about this policy: **[YOUR CONTACT EMAIL]**
+Questions about this policy: **zafrullahmehdi[at]gmail[dot]com**
