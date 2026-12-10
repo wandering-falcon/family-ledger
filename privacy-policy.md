@@ -1,6 +1,6 @@
 # Moneyleaf – Privacy Policy
 
-_Effective date: 10 December 2026_
+_Effective date: 11 December 2026_
 
 Moneyleaf ("the app") is a personal expense tracker for Android. This
 policy explains what data the app handles and how. In short: **your data stays
@@ -17,13 +17,11 @@ The developer has no server and cannot see, collect or access this data.
 ## 2. Google Drive backup (optional)
 
 If you turn on **Settings → Back up to Google Drive**, the app asks for
-permission to use your Google account for backups. It requests only these
-limited permissions:
+permission to use your Google account for backups. It requests one
+limited permission:
 
 - **`drive.appdata`**: lets the app store its backup files in a private,
   hidden area of *your* Google Drive that only this app can use.
-- **`drive.file`**: lets the app access only files that it created itself
-  (used to find and tidy up backups made by older versions of the app).
 
 The app **cannot** see, read or change any other files in your Google Drive.
 
