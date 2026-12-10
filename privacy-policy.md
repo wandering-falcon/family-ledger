@@ -1,8 +1,8 @@
-# Family Ledger – Privacy Policy
+# Moneyleaf – Privacy Policy
 
 _Effective date: 10 December 2026_
 
-Family Ledger ("the app") is a personal expense tracker for Android. This
+Moneyleaf ("the app") is a personal expense tracker for Android. This
 policy explains what data the app handles and how. In short: **your data stays
 on your phone and, if you choose, in your own Google Drive. The developer never
 receives it.**
@@ -35,9 +35,9 @@ email address so it can show which account is used for backups.
 You can stop backups at any time (Settings → Stop backing up) and remove the
 app's access at <https://myaccount.google.com/permissions>. You can delete the
 backups from within the app (Settings → Delete all data) or in Google Drive
-(Settings → Manage apps → Family Ledger → Delete hidden app data).
+(Settings → Manage apps → Moneyleaf → Delete hidden app data).
 
-**Limited Use disclosure:** Family Ledger's use and transfer of information
+**Limited Use disclosure:** Moneyleaf's use and transfer of information
 received from Google APIs adheres to the
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements. Data obtained through Google APIs is
