@@ -96,4 +96,4 @@ a new effective date.
 
 ## 11. Contact
 
-Questions about this policy: **zafrullahmehdi[at]gmail[dot]com**
+Questions about this policy: **support@metrolabs.in**
